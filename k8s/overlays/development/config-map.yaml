@@ -4,7 +4,8 @@ data:
     [
       "https://i.imgflip.com/7jqevq.jpg",
       "https://i.imgflip.com/7jqekl.jpg",
-      "https://i.imgflip.com/7jmwjs.jpg"
+      "https://i.imgflip.com/7jmwjs.jpg",
+      "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnd5NnA4dzF6YTdnaWk2d2FqNm1hNnd3a2lwNnlpd2I5YzIwNG1pZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tXL4FHPSnVJ0A/giphy.gif"
     ]
 kind: ConfigMap
 metadata:
